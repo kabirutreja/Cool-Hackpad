@@ -41,7 +41,8 @@ Encoder: Brightness down / up
 ## Attribution
 Encoder Knob by Kea workshop 
 https://www.printables.com/model/1000044-ec11-encoder-knob/files
+
 Special Thanks to TensorSwe for uploading their project that heapled me complete this project 
 https://stardance.hackclub.com/projects/45016
-qmk flash -kb kt_macropad -km vial
-```
+
+

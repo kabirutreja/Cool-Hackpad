@@ -1,0 +1,140 @@
+%PDF-1.5
+%€‚ƒ
+5 0 obj
+<< /Length 6 0 R /Filter /FlateDecode >>
+stream
+xÚ••Mn!…÷s
+N`aŒ9A¥.›#tQ©ÊlºéõKÿ’`â(iôŒ¾÷L!Æ’Büş]__÷€á¹=ï¿•ğñö÷òò(K–ğ¹İÔ&
+WˆÌØVç‚0q¦‹"ƒ&)Írß8³Q;o§	µgE:²lŸ9Ëös}<¬U®û,ª@%şì#*`¬Â˜*E(å¼P¸6¨SåŸìQ®äÓòœ9KUPT­Ú¾IA3–¶’Ğ¨Yûy`Q’#Ëö™³lï!Wçã`­r9XT“2d¢Xpì¿,Å¨yX}ÿÙ>Æ3½Ç\÷{Ù^¿/2;zbÈÕŸ±çîw=Dıİ—‡X¶÷MßÓc¬U.ÏÿH·¿]ßç‚õêĞ÷¶«'ì\;d¯ß™]³û»ÍFÍÁrÙ>®Ùbçr|£½~_d³n¬ ÊmÖ"ƒ©¶Á³I-9ÈE9/JY©™òOö(WòiûÅN
+endstream
+endobj
+6 0 obj
+364
+endobj
+7 0 obj
+<<
+/Type /Page
+/Parent 1 0 R
+/Resources <<
+    /ProcSet [/PDF /Text /ImageC /ImageB]
+    /Font 2 0 R
+    /XObject 3 0 R >>
+/MediaBox [0 0 841.896 595.296]
+/Contents 5 0 R
+>>
+endobj
+8 0 obj
+<</S /GoTo /D [7 0 R /Fit]
+>>
+endobj
+2 0 obj
+<<
+>>
+endobj
+3 0 obj
+<<
+
+>>
+endobj
+4 0 obj
+<< /JavaScript
+ << /Names
+    [ (JSInit) << /Type /Action /S /JavaScript /JS (
+function ShM\(aEntries\) {
+    var aParams = [];
+    for \(var i = 0; i < aEntries.length; ++i\) {
+        aParams.push\({
+            cName: aEntries[i][0],
+            cReturn: aEntries[i].length > 1 ? aEntries[i][1] : ''
+        }\)
+    }
+
+    var cChoice = app.popUpMenuEx.apply\(app, aParams\);
+    if \(cChoice == null || cChoice == ''\) return;
+
+    if \(cChoice.substring\(0, 1\) == '#'\) {
+        this.pageNum = parseInt\(cChoice.slice\(1\)\);
+        return;
+    }
+
+    // Fallback: some viewers return cName instead of cReturn
+    var url = cChoice;
+    if \(url.substring\(0, 4\) != 'http' && url.substring\(0, 4\) != 'file'\) {
+        var idx = url.indexOf\('http'\);
+        if \(idx < 0\) idx = url.indexOf\('file:'\);
+        if \(idx >= 0\) url = url.substring\(idx\);
+        else return;
+    }
+
+    if \(url.substring\(0, 8\) == 'file:///'\) app.openDoc\(url.substring\(7\)\);
+    else if \(url.substring\(0, 7\) == 'file://'\) app.openDoc\('//' + url.substring\(7\)\);
+    else app.launchURL\(url\);
+}
+) >> ]
+ >>
+>>
+endobj
+1 0 obj
+<<
+/Type /Pages
+/Kids [
+7 0 R
+]
+/Count 1
+>>
+endobj
+10 0 obj
+<<
+/Producer (KiCad PDF)
+/CreationDate (D:2026:09:10:13:06:24)
+/Creator (PCBNEW)
+/Title (hackpad.pdf)
+/Author ()
+/Subject ()
+>>
+endobj
+9 0 obj
+<<
+/Title (User.Drawings \(Page 1\))
+/Parent 11 0 R
+/A 8 0 R
+>>
+endobj
+11 0 obj
+<< /Type /Outlines
+   /Count 1
+   /First 9 0 R
+   /Last 9 0 R
+>>
+endobj
+12 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/Version /1.5
+/PageMode /UseOutlines
+/Outlines 11 0 R
+/Names 4 0 R
+/PageLayout /SinglePage
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000001881 00000 n 
+0000000706 00000 n 
+0000000727 00000 n 
+0000000749 00000 n 
+0000000015 00000 n 
+0000000453 00000 n 
+0000000472 00000 n 
+0000000661 00000 n 
+0000002084 00000 n 
+0000001940 00000 n 
+0000002163 00000 n 
+0000002244 00000 n 
+trailer
+<< /Size 13 /Root 12 0 R /Info 10 0 R >>
+startxref
+2385
+%%EOF

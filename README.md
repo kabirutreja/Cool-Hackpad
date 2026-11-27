@@ -42,7 +42,7 @@ Encoder: Brightness down / up
 Encoder Knob by Kea workshop 
 https://www.printables.com/model/1000044-ec11-encoder-knob/files
 
-Special Thanks to TensorSwe for uploading their project that healped me complete this project !
+Special Thanks to TensorSwe for uploading their project that helped me complete this project !
 https://stardance.hackclub.com/projects/45016
 
 # Preview images
